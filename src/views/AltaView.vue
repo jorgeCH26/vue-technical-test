@@ -4,7 +4,7 @@
       <VCardTitle>Alta</VCardTitle>
       <VCardText>
         <div class="text-sm opacity-80">
-          Captura un registro; se guardará localmente y quedará disponible en Consulta.
+          Registra una nueva tarifa
         </div>
       </VCardText>
 

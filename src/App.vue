@@ -21,5 +21,4 @@
 <script setup lang="ts">
 import AppTabs from './components/AppTabs.vue'
 import ToastHost from './components/ToastHost.vue'
-// Removed the tab ref as it is no longer needed with RouterView
 </script>
