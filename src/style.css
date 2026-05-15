@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: winter --default;
+}
+
+/* Fondo blanco para inputs (DaisyUI + Vuetify) */
+.input,
+.textarea,
+.select {
+  background-color: #fff;
+}
+
+.v-field {
+  background-color: #fff;
+}
+
+.v-field .v-field__overlay {
+  background-color: #fff !important;
+  opacity: 1 !important;
+}
+
+/* Hover global para botones (DaisyUI + Vuetify) */
+.btn,
+.v-btn {
+  transition: filter 120ms ease-in-out;
+}
+
+.btn:not(.btn-disabled):hover {
+  filter: brightness(0.95);
+}
+
+.v-btn:not(.v-btn--disabled):hover {
+  filter: brightness(0.95);
+}
